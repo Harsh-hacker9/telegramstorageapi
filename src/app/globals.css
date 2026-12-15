@@ -1,0 +1,143 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+    --font-display: "Sora", "Inter", system-ui, sans-serif;
+
+    --background: 220 33% 98%;
+    --foreground: 222 28% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 28% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 28% 12%;
+
+    --primary: 243 72% 57%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 20% 96%;
+    --secondary-foreground: 222 22% 22%;
+
+    --muted: 220 20% 96%;
+    --muted-foreground: 220 10% 45%;
+
+    --accent: 243 100% 97%;
+    --accent-foreground: 243 60% 40%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 18% 91%;
+    --input: 220 18% 90%;
+    --ring: 243 72% 57%;
+
+    --radius: 0.85rem;
+  }
+
+  .dark {
+    --background: 224 30% 7%;
+    --foreground: 220 20% 96%;
+
+    --card: 224 26% 10%;
+    --card-foreground: 220 20% 96%;
+
+    --popover: 224 26% 10%;
+    --popover-foreground: 220 20% 96%;
+
+    --primary: 243 80% 68%;
+    --primary-foreground: 224 40% 10%;
+
+    --secondary: 224 20% 16%;
+    --secondary-foreground: 220 20% 92%;
+
+    --muted: 224 20% 16%;
+    --muted-foreground: 220 12% 65%;
+
+    --accent: 243 40% 20%;
+    --accent-foreground: 243 90% 88%;
+
+    --destructive: 0 65% 58%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 224 18% 19%;
+    --input: 224 18% 22%;
+    --ring: 243 80% 68%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-sans);
+    font-feature-settings: "cv11", "ss01";
+  }
+
+  ::selection {
+    background: hsl(var(--primary) / 0.18);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.022em;
+  }
+}
+
+@layer components {
+  .surface {
+    @apply rounded-2xl border border-border bg-card shadow-soft;
+  }
+
+  .surface-hover {
+    @apply transition-all duration-200 hover:shadow-lift hover:border-border/80;
+  }
+
+  .label-caps {
+    @apply text-[11px] font-semibold uppercase tracking-[0.14em] text-muted-foreground;
+  }
+
+  .grid-bg {
+    background-image:
+      linear-gradient(to right, hsl(var(--border) / 0.65) 1px, transparent 1px),
+      linear-gradient(to bottom, hsl(var(--border) / 0.65) 1px, transparent 1px);
+    background-size: 64px 64px;
+    mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, black 20%, transparent 75%);
+  }
+
+  .glow {
+    background: radial-gradient(closest-side, hsl(var(--primary) / 0.28), transparent);
+    filter: blur(48px);
+  }
+
+  .gradient-text {
+    background: linear-gradient(100deg, hsl(var(--primary)) 0%, #8b5cf6 55%, #06b6d4 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: hsl(var(--border));
+    border-radius: 999px;
+  }
+}
+
+@layer utilities {
+  .animate-delay-1 { animation-delay: 80ms; }
+  .animate-delay-2 { animation-delay: 160ms; }
+  .animate-delay-3 { animation-delay: 240ms; }
+}
