@@ -1,8 +1,15 @@
 # TeleStore Cloud
 
-Multi-user cloud storage platform where every account connects **its own Telegram bot and private channel**, manages files through a premium dashboard, and issues scoped storage APIs. A separate Super Admin area controls users, storage, API access and platform settings.
+[![Next.js](https://img.shields.io/badge/Next.js-14-black)](https://nextjs.org)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)](https://www.typescriptlang.org)
+[![Firebase](https://img.shields.io/badge/Firebase-Firestore%20%2B%20Auth-orange)](https://firebase.google.com)
+[![Telegram Bot API](https://img.shields.io/badge/Telegram-Bot%20API-26A5E4)](https://core.telegram.org/bots/api)
 
-Built for **Vercel** with Next.js App Router, Firebase (Firestore + Authentication) and the Telegram Bot API.
+**Telegram cloud storage API** — store, upload, download and stream files through your own Telegram bot and private channel. Multi-user cloud storage platform where every account connects **its own Telegram bot and private channel**, manages files through a premium dashboard, and issues scoped storage APIs. A separate Super Admin area controls users, storage, API access and platform settings.
+
+Built for **Vercel** with Next.js App Router, Firebase (Firestore + Authentication) and the Telegram Bot API. Includes a chunked upload pipeline (400 KB browser chunks → Firestore staging → 4 MB Telegram parts), an admin-only streaming preview API, and a recruitment documents API.
+
+**Tags:** telegram storage, telegram cloud storage, telegram bot api, cloud storage, file storage, file upload, chunked upload, nextjs, nextjs 14, react, typescript, tailwind css, firebase, firestore, firebase auth, vercel, rest api, storage api, telegram api, self-hosted storage.
 
 ---
 
